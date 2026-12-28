@@ -4,8 +4,10 @@ Kite är en svensk assistent för Windows. Du säger eller skriver vad du vill, 
 
 ## Installera
 
-1. Öppna [den senaste versionen](https://github.com/IntoolsAdmin/kite-download/releases/latest). Är sidan tom har ingen version släppts än.
-2. Hämta filen som slutar på `Setup.exe` och öppna den.
+### [Ladda ner Kite](https://github.com/IntoolsAdmin/kite-download/releases/download/v0.9.11/kite-0.9.11-win-x64-Setup.exe)
+
+1. Klicka på länken ovanför. Filen är på 226 MB.
+2. Öppna filen när den är hämtad.
 3. Windows känner inte igen avsändaren och varnar. Välj **Mer information** och sedan **Kör ändå**. Gör det bara med en fil som du själv har hämtat härifrån.
 
 Stoppar Smart App Control filen går den inte att installera på din dator än. Stäng inte av skyddet för Kites skull.
