@@ -4,7 +4,7 @@ Kite är en svensk assistent för Windows. Du säger eller skriver vad du vill, 
 
 ## Installera
 
-### [Ladda ner Kite](https://github.com/IntoolsAdmin/kite-download/releases/download/v0.9.14/kite-0.9.14-win-x64-Setup.exe)
+### [Ladda ner Kite](https://github.com/IntoolsAdmin/kite-download/releases/download/v0.9.15/kite-0.9.15-win-x64-Setup.exe)
 
 1. Klicka på länken ovanför. Filen är på 226 MB.
 2. Öppna filen när den är hämtad.
